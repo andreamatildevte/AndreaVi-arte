@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página no encontrada | Andrea Viñarte</title>
+<meta name="description" content="La página que buscás no existe.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#20382F">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#20382F;--verde-2:#52685C;--dorado:#B49A68;--crema:#F1EBDD;--papel:#FBF8F2;--arena:#E8DFCC;
+  --sans:'Lato',Arial,sans-serif;--serif:'Merriweather',Georgia,serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --header:76px;--gutter:clamp(30px,8vw,140px);
+  --aire:clamp(96px,13vw,176px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 28px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--verde);font:400 16px/1.7 var(--serif);transition:background-color .9s var(--ease)}
+body[data-tono=papel]{background:var(--papel)}
+body[data-tono=arena]{background:var(--arena)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:
+  repeating-linear-gradient(0deg,rgba(32,56,47,.028) 0 1px,transparent 1px 4px),
+  repeating-linear-gradient(90deg,rgba(180,154,104,.05) 0 1px,transparent 1px 4px)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+ul,ol{list-style:none;margin:0;padding:0}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--sans);font-weight:700;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(33px,4.6vw,60px)}
+h3{font-size:clamp(22px,2.3vw,30px);line-height:1.18}
+img,svg{display:block}
+:focus-visible{outline:2px solid var(--dorado);outline-offset:4px}
+.wrap{width:min(1160px,100% - 2*var(--gutter));margin-inline:auto;position:relative;z-index:2}
+.sec{padding-block:var(--aire);position:relative}
+.bajada{color:var(--verde-2);max-width:54ch;margin-top:22px}
+.saltar{position:fixed;left:12px;top:-80px;z-index:99;background:var(--papel);padding:12px 18px}
+.saltar:focus{top:12px}
+
+/* Botones */
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:14px 26px;background:var(--crema);color:var(--verde);font:700 16px/1.2 var(--sans);text-decoration:none;transition:color .5s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--dorado);transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn .fl{transition:transform .5s var(--ease)}
+.btn.osc{background:var(--verde);color:var(--crema)}
+.btn.osc::before{background:var(--verde-2)}
+.btn.linea{background:transparent;color:var(--crema);box-shadow:inset 0 0 0 1px rgba(241,235,221,.6)}
+.link{display:inline-flex;align-items:center;gap:10px;font:700 16px/1.3 var(--sans);text-decoration:none;padding:10px 0;background:linear-gradient(var(--dorado),var(--dorado)) 0 calc(100% - 6px)/100% 1px no-repeat}
+.link svg{width:18px;height:18px;transition:transform .5s var(--ease)}
+@media(hover:hover){
+  .btn:hover::before{transform:none;transform-origin:left}
+  .btn.linea:hover{color:var(--verde)}
+  .btn:hover .fl,.link:hover svg{transform:translateX(6px)}
+}
+.ic{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* Header */
+.top{position:sticky;top:0;z-index:30;height:var(--header);color:var(--crema);transition:color .5s,background-color .5s,transform .6s var(--ease)}
+.top .in{height:100%;padding-inline:clamp(20px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid rgba(180,154,104,.4)}
+.top.solido{color:var(--verde);background:rgba(251,248,242,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.top.oculto:not(:focus-within){transform:translateY(-101%)}
+.marca{display:flex;align-items:center;gap:13px;text-decoration:none;font:700 18px/1.15 var(--sans);letter-spacing:-.01em}
+.marca small{display:block;font:400 13px/1.3 var(--sans);letter-spacing:0;opacity:.85}
+.marca svg{width:38px;height:38px;color:var(--dorado)}
+.marca img{height:46px;width:auto}
+.marca:not(.sin-logo) .texto{display:none}
+.top:not(.solido) .marca img{filter:brightness(0) invert(1)}
+.nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,32px);font:400 16px var(--sans)}
+.nav a:not(.btn){position:relative;text-decoration:none;padding:12px 0}
+.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:1.5px;background:var(--dorado);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.nav a:hover::after,.nav a.act::after{transform:none}
+.nav .btn{min-height:44px;padding:10px 18px;font-size:15px}
+.top.solido .nav .btn{background:var(--verde);color:var(--crema)}
+.top.solido .nav .btn::before{background:var(--verde-2)}
+.hamb{display:none;width:48px;height:48px;position:relative;margin-right:-10px}
+.hamb i{position:absolute;left:11px;right:11px;top:23px;height:1.5px;background:currentColor;transition:transform .5s var(--ease)}
+.hamb i:first-child{transform:translateY(-4px)}.hamb i:last-child{transform:translateY(4px)}
+.hamb[aria-expanded=true] i:first-child{transform:rotate(45deg)}.hamb[aria-expanded=true] i:last-child{transform:rotate(-45deg)}
+
+.pie{background:#172B24;color:var(--crema);font:400 15px/1.6 var(--sans);padding:52px 0 104px;position:relative}
+.pie .wrap{display:grid;gap:28px}
+.pie .marca img{filter:brightness(0) invert(1)}
+.pie .arriba{display:grid;gap:22px}
+.pie nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+.pie nav a{padding:8px 0;text-decoration:none}
+.pie nav a:hover{text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:5px}
+.pie .fin{border-top:1px solid rgba(180,154,104,.4);padding-top:22px;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;font-size:14px;color:#D3CFC0}
+
+.perdida{min-height:72vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:60px}
+.perdida h1{font-size:clamp(38px,6vw,76px)}
+.perdida p{margin:20px 0 32px}
+.perdida svg{width:min(600px,100%);margin-bottom:34px;fill:none;stroke:var(--dorado);stroke-width:2;stroke-linecap:round}
+.perdida path{stroke-dasharray:1;animation:d 2.2s var(--ease) both}
+@keyframes d{from{stroke-dashoffset:1}}
+@media(prefers-reduced-motion:reduce){.perdida path{animation:none}}
+.top .btn{min-height:44px;padding:10px 18px;font-size:15px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="i-fl" viewBox="0 0 24 24"><path class="ic" d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-mas" viewBox="0 0 24 24"><path class="ic" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-marca" viewBox="0 0 40 40"><path class="ic" d="M3 31C13 31 15 9 23 9c5 0 7 4 7 8 0 5-4 8-10 8S10 22 10 17c0-4 2-8 7-8 8 0 10 22 20 22"/></symbol>
+</svg>
+
+<header class="top solido"><div class="in">
+  <a class="marca" href="index.html" aria-label="Andrea Viñarte, Estudio Socio Jurídico. Inicio"><img src="logo.webp" alt="" onerror="this.parentNode.classList.add('sin-logo');this.remove()"><svg class="texto" aria-hidden="true"><use href="#i-marca"/></svg><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span></a>
+  <a class="btn osc" href="index.html">Volver al inicio</a>
+</div></header>
+<main class="wrap perdida">
+<svg viewBox="0 0 600 120" aria-hidden="true"><path pathLength="1" d="M4 60C120 60 130 8 176 8c30 0 40 22 40 42 0 26-22 42-54 42s-48-20-48-42S130 8 162 8c70 0 80 90 170 90 60 0 60-60 100-60 26 0 34 18 34 30"/></svg>
+<h1>Acá se cortó el hilo</h1>
+<p>La página que buscás no existe o cambió de lugar.</p>
+<a class="btn osc" href="index.html">Volver al inicio</a>
+</main>
+<footer class="pie"><div class="wrap">
+  <div class="arriba">
+    <a class="marca" href="index.html" aria-label="Andrea Viñarte, Estudio Socio Jurídico. Inicio"><img src="logo.webp" alt="" onerror="this.parentNode.classList.add('sin-logo');this.remove()"><svg class="texto" aria-hidden="true"><use href="#i-marca"/></svg><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span></a>
+    <nav aria-label="Pie de página"><a href="index.html#sobre-mi">Sobre mí</a><a href="index.html#servicios">Servicios</a><a href="index.html#preguntas">Preguntas frecuentes</a><a href="index.html#contacto">Contacto</a></nav>
+  </div>
+  <nav aria-label="Legales"><a href="legal.html#aviso">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#terminos">Términos</a></nav>
+  <div class="fin"><span>© <span id="anio">2026</span> Andrea Matilde Viñarte Suarez</span><span>Diseño &amp; creación web · <a href="https://iuremarketingabogados.com.ar/" target="_blank" rel="noopener">IURE</a></span></div>
+</div></footer>
+<script>document.getElementById('anio').textContent=new Date().getFullYear()</script>
+</body>
+</html>
