@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Andrea Viñarte | Abogada y Lic. en Trabajo Social en Moreno, Zona Oeste</title>
 <meta name="description" content="Sucesiones, inmuebles y derecho laboral, con mirada social. Atención en Moreno, Zona Oeste y de forma virtual. Consultá por WhatsApp.">
 <meta name="theme-color" content="#20382F">
@@ -10,9 +12,12 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="Andrea Viñarte | Estudio Socio Jurídico">
 <meta property="og:description" content="Abogada y Lic. en Trabajo Social. Sucesiones, inmuebles y derecho laboral en Moreno, Zona Oeste y virtual.">
-<!-- Al tener dominio: og:image, og:url y canonical llevan la URL absoluta -->
-<meta property="og:image" content="og.jpg">
+<meta property="og:image" content="https://switchgestion2026-oss.github.io/AndreaVi-arte/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de Andrea Viñarte, Abordaje Socio Jurídico Integral">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
@@ -74,12 +79,15 @@ img,svg{display:block}
 .top .in{height:100%;padding-inline:clamp(20px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid rgba(180,154,104,.4)}
 .top.solido{color:var(--verde);background:rgba(251,248,242,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
 .top.oculto:not(:focus-within){transform:translateY(-101%)}
-.marca{display:flex;align-items:center;gap:13px;text-decoration:none;font:700 18px/1.15 var(--sans);letter-spacing:-.01em}
+.marca{display:flex;align-items:center;gap:calc(var(--lh)*.09);--lh:56px;text-decoration:none;font:700 18px/1.15 var(--sans);letter-spacing:-.01em}
 .marca small{display:block;font:400 13px/1.3 var(--sans);letter-spacing:0;opacity:.85}
-.marca svg{width:38px;height:38px;color:var(--dorado)}
-.marca img{height:46px;width:auto}
+.flor{height:var(--lh);width:var(--lh);flex:none;overflow:visible}
+.lg{position:relative;display:block}
+.marca img{height:var(--lh);width:calc(var(--lh)*2.9);object-fit:cover;object-position:100% 50%;transition:opacity .5s}
+.sin-logo .lg{display:none}
 .marca:not(.sin-logo) .texto{display:none}
-.top:not(.solido) .marca img{filter:brightness(0) invert(1)}
+.top .lg-claro{position:absolute;left:0;top:0}
+.top.solido .lg-claro,.top:not(.solido) .lg-osc{opacity:0}
 .nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,32px);font:400 16px var(--sans)}
 .nav a:not(.btn){position:relative;text-decoration:none;padding:12px 0}
 .nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:1.5px;background:var(--dorado);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
@@ -239,7 +247,7 @@ main{position:relative;isolation:isolate}
 
 .pie{background:#172B24;color:var(--crema);font:400 15px/1.6 var(--sans);padding:52px 0 104px;position:relative}
 .pie .wrap{display:grid;gap:28px}
-.pie .marca img{filter:brightness(0) invert(1)}
+.pie .marca{--lh:78px;justify-self:start}
 .pie .arriba{display:grid;gap:22px}
 .pie nav{display:flex;flex-wrap:wrap;gap:4px 26px}
 .pie nav a{padding:8px 0;text-decoration:none}
@@ -256,7 +264,8 @@ main{position:relative;isolation:isolate}
   .nav{position:fixed;inset:0;height:100vh;height:100dvh;background:var(--verde);color:var(--crema);flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;padding:var(--header) 32px 32px;font-size:28px;font-weight:700;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .7s var(--ease),visibility .7s}
   .top.abierto{color:var(--crema);-webkit-backdrop-filter:none;backdrop-filter:none;background:transparent;transform:none!important}
   .top.abierto .marca{position:relative;z-index:2}
-  .top.abierto .marca img{filter:brightness(0) invert(1)}
+  .top.abierto .lg-claro{opacity:1}.top.abierto .lg-osc{opacity:0}
+  .marca{--lh:50px}.pie .marca{--lh:68px}
   .top.abierto .nav{clip-path:inset(0);visibility:visible}
   .nav .btn,.top.solido .nav .btn{margin-top:22px;font-size:17px;min-height:54px;background:var(--crema);color:var(--verde)}
 }
@@ -282,8 +291,7 @@ main{position:relative;isolation:isolate}
   .err .fijo{position:sticky;top:calc(var(--header) + 30px);align-self:start}
   .faq{grid-template-columns:.7fr 1fr;gap:clamp(60px,8vw,120px)}
   .faq h2{position:sticky;top:calc(var(--header) + 30px);align-self:start}
-  .pasos{grid-template-columns:repeat(4,1fr);gap:36px;margin-top:96px}
-  .paso>.r{padding-top:30px}
+  .pasos{grid-template-columns:repeat(4,1fr);gap:36px;margin-top:64px}
   .pie .arriba{display:flex;justify-content:space-between;align-items:center;gap:30px}
   /* paneles que se abren en horizontal */
   .casos{display:flex;height:430px;border:1px solid var(--dorado)}
@@ -331,14 +339,12 @@ html:not(.js) .caso .resp{padding-bottom:24px}
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
   <symbol id="i-fl" viewBox="0 0 24 24"><path class="ic" d="M4 12h16M14 6l6 6-6 6"/></symbol>
   <symbol id="i-mas" viewBox="0 0 24 24"><path class="ic" d="M12 5v14M5 12h14"/></symbol>
-  <symbol id="i-marca" viewBox="0 0 40 40"><path class="ic" d="M3 31C13 31 15 9 23 9c5 0 7 4 7 8 0 5-4 8-10 8S10 22 10 17c0-4 2-8 7-8 8 0 10 22 20 22"/></symbol>
 </svg>
 
 <header class="top" id="top">
   <div class="in">
     <a class="marca" href="#contenido" aria-label="Andrea Viñarte, Estudio Socio Jurídico. Inicio">
-      <img src="logo.webp" alt="" onerror="this.parentNode.classList.add('sin-logo');this.remove()">
-      <svg class="texto" aria-hidden="true"><use href="#i-marca"/></svg><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span>
+      <svg class="flor" viewBox="61 65 670 670" aria-hidden="true"><defs><clipPath id="a-t"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/></clipPath><clipPath id="a-b"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></clipPath><clipPath id="a-l"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/></clipPath><clipPath id="a-r"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/></clipPath></defs><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171" fill="#F9F0E3"/><g clip-path="url(#a-l)"><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="#4F6A59"/><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="none" stroke="#BE9B53" stroke-width="16"/></g><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#17392B"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/><g clip-path="url(#a-l)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#a-r)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#a-t)"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/></g><g clip-path="url(#a-l)"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/></g><g fill="none" stroke="#BE9B53" stroke-width="16"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></g></svg><span class="lg"><img class="lg-osc" src="logo.webp" alt="" width="960" height="244" onerror="this.closest('.marca').classList.add('sin-logo')"><img class="lg-claro" src="logo-claro.webp" alt="" width="960" height="244" onerror="this.closest('.marca').classList.add('sin-logo')"></span><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span>
     </a>
     <button class="hamb" aria-label="Menú" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
     <nav class="nav" id="nav" aria-label="Principal">
@@ -515,7 +521,7 @@ html:not(.js) .caso .resp{padding-bottom:24px}
 
 <footer class="pie"><div class="wrap">
   <div class="arriba">
-    <a class="marca" href="#contenido" aria-label="Andrea Viñarte, Estudio Socio Jurídico. Inicio"><img src="logo.webp" alt="" onerror="this.parentNode.classList.add('sin-logo');this.remove()"><svg class="texto" aria-hidden="true"><use href="#i-marca"/></svg><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span></a>
+    <a class="marca" href="#contenido" aria-label="Andrea Viñarte, Estudio Socio Jurídico. Inicio"><svg class="flor" viewBox="61 65 670 670" aria-hidden="true"><defs><clipPath id="p-t"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/></clipPath><clipPath id="p-b"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></clipPath><clipPath id="p-l"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/></clipPath><clipPath id="p-r"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/></clipPath></defs><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171" fill="#F9F0E3"/><g clip-path="url(#p-l)"><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="#4F6A59"/><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="none" stroke="#BE9B53" stroke-width="16"/></g><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#17392B"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/><g clip-path="url(#p-l)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#p-r)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#p-t)"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/></g><g clip-path="url(#p-l)"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/></g><g fill="none" stroke="#BE9B53" stroke-width="16"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></g></svg><span class="lg"><img class="lg-claro" src="logo-claro.webp" alt="" width="960" height="244" onerror="this.closest('.marca').classList.add('sin-logo')"></span><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span></a>
     <nav aria-label="Pie de página"><a href="#sobre-mi">Sobre mí</a><a href="#servicios">Servicios</a><a href="#preguntas">Preguntas frecuentes</a><a href="#contacto">Contacto</a></nav>
   </div>
   <nav aria-label="Legales"><a href="legal.html#aviso">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#terminos">Términos</a></nav>
@@ -524,6 +530,30 @@ html:not(.js) .caso .resp{padding-bottom:24px}
 
 <a class="wa fuera" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20quiero%20hacerte%20una%20consulta" aria-label="Consultar por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 
+<script>
+/* Logo: los círculos se separan y se vuelven a unir cada tanto */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var CADA=9000,ABRE=48,DURA=3200;
+  var dir={t:[0,-1],b:[0,1],l:[-1,0],r:[1,0],h:[-1,0]};
+  function suave(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+  document.querySelectorAll('.marca').forEach(function(m){
+    var es=[].map.call(m.querySelectorAll('.flor ellipse'),function(e){return{e:e,d:dir[e.dataset.k],x:+e.getAttribute('cx'),y:+e.getAttribute('cy')}}),activo=false,visto=false;
+    function mover(){
+      if(activo||!visto||document.hidden)return;
+      activo=true;var t0=performance.now();
+      requestAnimationFrame(function paso(t){
+        var p=Math.max(0,Math.min(1,(t-t0)/DURA)),a=p<.4?suave(p/.4):p<.55?1:1-suave((p-.55)/.45);
+        es.forEach(function(o){o.e.setAttribute('cx',(o.x+o.d[0]*a*ABRE).toFixed(1));o.e.setAttribute('cy',(o.y+o.d[1]*a*ABRE).toFixed(1))});
+        if(p<1)requestAnimationFrame(paso);else activo=false;
+      });
+    }
+    new IntersectionObserver(function(x){visto=x[0].isIntersecting}).observe(m);
+    m.addEventListener('pointerenter',mover);
+    setTimeout(mover,1800);setInterval(mover,CADA);
+  });
+})();
+</script>
 <script>
 (function(){
   var d=document,$=function(s,c){return (c||d).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))};
@@ -591,7 +621,7 @@ html:not(.js) .caso .resp{padding-bottom:24px}
   function el(n,a){var e=d.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e}
   function trazar(){
     var m=main.getBoundingClientRect(),W=m.width,wrap=$('.miradas').getBoundingClientRect(),g=wrap.left-m.left;
-    var chico=innerWidth<1000,izq=chico?g*.42:g/2,der=chico?izq:W-g/2,K=[];
+    var chico=true,izq=innerWidth<1000?g*.42:g/2,der=izq,K=[];
     function y(e,b){var r=e.getBoundingClientRect();return (b?r.bottom:r.top)-m.top}
     /* K: x, y, dirección (v|h), nodo, lazada previa */
     $$('main>section').forEach(function(s){
@@ -609,7 +639,7 @@ html:not(.js) .caso .resp{padding-bottom:24px}
     });
     var r=fin.getBoundingClientRect();
     K.push([izq,y($('h2',cierre))+18,'v',!0,!chico]);
-    K.push([r.left-m.left-7,r.top-m.top+r.height/2,'h',!1]);
+    K.push([izq,r.top-m.top+r.height/2,'v',!0]);
     svg.innerHTML='';segs=[];nodos=[];tabla=[];total=0;
     function seg(q){var p=el('path',{d:q}),L=p.getTotalLength();p.style.strokeDasharray=L+' '+(L+9);p.style.strokeDashoffset=L;segs.push({p:p,L:L,i:total,v:-1});
       var n=Math.max(4,Math.min(40,L/30|0)),i,max=tabla.length?tabla[tabla.length-1][0]:0;
