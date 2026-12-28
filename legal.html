@@ -6,9 +6,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Información legal | Andrea Viñarte</title>
-<meta name="description" content="Aviso legal, privacidad y términos de uso del sitio de Andrea Viñarte, Estudio Socio Jurídico.">
+<meta name="description" content="Aviso legal, privacidad y términos de uso del sitio de Andrea Viñarte, Abordaje Sociojurídico Integral.">
 <meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#20382F">
+<meta name="theme-color" content="#FCF8F0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,93 +16,88 @@
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --verde:#20382F;--verde-2:#52685C;--dorado:#B49A68;--crema:#F1EBDD;--papel:#FBF8F2;--arena:#E8DFCC;
+  --verde:#456554;--verde-2:#6B8777;--dorado:#B99C62;--boton:#CBAD72;--crema:#F6EFE2;--papel:#FCF8F0;--arena:#EFE4CF;
+  --tinta:#38372F;--tinta-2:#5C5A4F;
   --sans:'Lato',Arial,sans-serif;--serif:'Merriweather',Georgia,serif;
   --ease:cubic-bezier(.22,1,.36,1);
   --header:76px;--gutter:clamp(30px,8vw,140px);
-  --aire:clamp(96px,13vw,176px);
+  --aire:clamp(72px,9vw,124px);
 }
 *,*::before,*::after{box-sizing:border-box}
 html,body{overflow-x:clip}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 28px);-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--crema);color:var(--verde);font:400 16px/1.7 var(--serif);transition:background-color .9s var(--ease)}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 16px/1.7 var(--serif);transition:background-color .9s var(--ease)}
 body[data-tono=papel]{background:var(--papel)}
 body[data-tono=arena]{background:var(--arena)}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;background:
-  repeating-linear-gradient(0deg,rgba(32,56,47,.028) 0 1px,transparent 1px 4px),
+  repeating-linear-gradient(0deg,rgba(69,101,84,.022) 0 1px,transparent 1px 4px),
   repeating-linear-gradient(90deg,rgba(180,154,104,.05) 0 1px,transparent 1px 4px)}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
 ul,ol{list-style:none;margin:0;padding:0}
-h1,h2,h3,p,figure{margin:0}
-h1,h2,h3{font-family:var(--sans);font-weight:700;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h1,h2,h3,h4,p,figure{margin:0}
+h1,h2,h3,h4{color:var(--verde);font-family:var(--sans);font-weight:700;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
 h2{font-size:clamp(33px,4.6vw,60px)}
 h3{font-size:clamp(22px,2.3vw,30px);line-height:1.18}
 img,svg{display:block}
 :focus-visible{outline:2px solid var(--dorado);outline-offset:4px}
 .wrap{width:min(1160px,100% - 2*var(--gutter));margin-inline:auto;position:relative;z-index:2}
 .sec{padding-block:var(--aire);position:relative}
-.bajada{color:var(--verde-2);max-width:54ch;margin-top:22px}
+.bajada{color:var(--tinta-2);max-width:54ch;margin-top:22px}
 .saltar{position:fixed;left:12px;top:-80px;z-index:99;background:var(--papel);padding:12px 18px}
 .saltar:focus{top:12px}
 
 /* Botones */
-.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:14px 26px;background:var(--crema);color:var(--verde);font:700 16px/1.2 var(--sans);text-decoration:none;transition:color .5s var(--ease)}
-.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--dorado);transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:14px 26px;background:var(--boton);color:#2F3A32;font:700 16px/1.2 var(--sans);text-decoration:none;transition:color .5s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--verde);transform:scaleX(0);transform-origin:right;transition:transform .6s var(--ease)}
 .btn svg{width:20px;height:20px;flex:none}
 .btn .fl{transition:transform .5s var(--ease)}
-.btn.osc{background:var(--verde);color:var(--crema)}
-.btn.osc::before{background:var(--verde-2)}
-.btn.linea{background:transparent;color:var(--crema);box-shadow:inset 0 0 0 1px rgba(241,235,221,.6)}
-.link{display:inline-flex;align-items:center;gap:10px;font:700 16px/1.3 var(--sans);text-decoration:none;padding:10px 0;background:linear-gradient(var(--dorado),var(--dorado)) 0 calc(100% - 6px)/100% 1px no-repeat}
+.link{color:var(--verde);display:inline-flex;align-items:center;gap:10px;font:700 16px/1.3 var(--sans);text-decoration:none;padding:10px 0;background:linear-gradient(var(--dorado),var(--dorado)) 0 calc(100% - 6px)/100% 1px no-repeat}
 .link svg{width:18px;height:18px;transition:transform .5s var(--ease)}
 @media(hover:hover){
   .btn:hover::before{transform:none;transform-origin:left}
-  .btn.linea:hover{color:var(--verde)}
+  .btn:hover{color:var(--papel)}
   .btn:hover .fl,.link:hover svg{transform:translateX(6px)}
 }
 .ic{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 
 /* Header */
-.top{position:sticky;top:0;z-index:30;height:var(--header);color:var(--crema);transition:color .5s,background-color .5s,transform .6s var(--ease)}
+.top{position:sticky;top:0;z-index:30;height:var(--header);color:var(--verde);background:rgba(252,248,240,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:transform .6s var(--ease)}
 .top .in{height:100%;padding-inline:clamp(20px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid rgba(180,154,104,.4)}
-.top.solido{color:var(--verde);background:rgba(251,248,242,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.top.oculto:not(:focus-within){transform:translateY(-101%)}
-.marca{display:flex;align-items:center;gap:calc(var(--lh)*.09);--lh:56px;text-decoration:none;font:700 18px/1.15 var(--sans);letter-spacing:-.01em}
-.marca small{display:block;font:400 13px/1.3 var(--sans);letter-spacing:0;opacity:.85}
+.marca{display:flex;align-items:center;gap:calc(var(--lh)*.09);--lh:56px;text-decoration:none;font:700 18px/1.15 var(--sans);letter-spacing:-.01em;color:var(--verde)}
+.marca small{display:block;font:400 13px/1.3 var(--sans);letter-spacing:0;color:var(--tinta-2);margin-top:3px;white-space:nowrap}
+.marca .texto{padding-left:8px}
 .flor{height:var(--lh);width:var(--lh);flex:none;overflow:visible}
 .lg{position:relative;display:block}
 .marca img{height:var(--lh);width:calc(var(--lh)*2.9);object-fit:cover;object-position:100% 50%;transition:opacity .5s}
 .sin-logo .lg{display:none}
-.marca:not(.sin-logo) .texto{display:none}
-.top .lg-claro{position:absolute;left:0;top:0}
-.top.solido .lg-claro,.top:not(.solido) .lg-osc{opacity:0}
+.pie .marca:not(.sin-logo) .texto{display:none}
 .nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,32px);font:400 16px var(--sans)}
 .nav a:not(.btn){position:relative;text-decoration:none;padding:12px 0}
 .nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:1.5px;background:var(--dorado);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
 .nav a:hover::after,.nav a.act::after{transform:none}
 .nav .btn{min-height:44px;padding:10px 18px;font-size:15px}
-.top.solido .nav .btn{background:var(--verde);color:var(--crema)}
-.top.solido .nav .btn::before{background:var(--verde-2)}
+.wa-top{display:none}
 .hamb{display:none;width:48px;height:48px;position:relative;margin-right:-10px}
 .hamb i{position:absolute;left:11px;right:11px;top:23px;height:1.5px;background:currentColor;transition:transform .5s var(--ease)}
 .hamb i:first-child{transform:translateY(-4px)}.hamb i:last-child{transform:translateY(4px)}
 .hamb[aria-expanded=true] i:first-child{transform:rotate(45deg)}.hamb[aria-expanded=true] i:last-child{transform:rotate(-45deg)}
 
-.pie{background:#172B24;color:var(--crema);font:400 15px/1.6 var(--sans);padding:52px 0 104px;position:relative}
+.pie{background:var(--papel);border-top:1px solid var(--dorado);color:var(--tinta);font:400 15px/1.6 var(--sans);padding:48px 0 44px;position:relative}
 .pie .wrap{display:grid;gap:28px}
 .pie .marca{--lh:78px;justify-self:start}
 .pie .arriba{display:grid;gap:22px}
 .pie nav{display:flex;flex-wrap:wrap;gap:4px 26px}
 .pie nav a{padding:8px 0;text-decoration:none}
 .pie nav a:hover{text-decoration:underline;text-decoration-color:var(--dorado);text-underline-offset:5px}
-.pie .fin{border-top:1px solid rgba(180,154,104,.4);padding-top:22px;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;font-size:14px;color:#D3CFC0}
+.pie .fin{border-top:1px solid rgba(180,154,104,.4);padding-top:22px;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;font-size:14px;color:var(--tinta-2)}
 
 .legal{padding-block:72px 110px;max-width:760px}
 .legal h1{font-size:clamp(38px,5.5vw,64px)}
 .legal h2{font-size:28px;margin-bottom:16px}
 .legal section{margin-top:52px;padding-top:32px;border-top:1px solid var(--dorado)}
 .legal p+p{margin-top:16px}
+.top .marca{position:relative}
 .top .btn{min-height:44px;padding:10px 18px;font-size:15px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 </style>
@@ -111,17 +106,18 @@ img,svg{display:block}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
   <symbol id="i-fl" viewBox="0 0 24 24"><path class="ic" d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-dedo" viewBox="0 0 24 24"><path class="ic" d="M18 11v-1a2 2 0 0 0-4 0M14 10V9a2 2 0 0 0-4 0v1M10 9.5V4a2 2 0 0 0-4 0v10M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
   <symbol id="i-mas" viewBox="0 0 24 24"><path class="ic" d="M12 5v14M5 12h14"/></symbol>
 </svg>
 
-<header class="top solido"><div class="in">
-  <a class="marca" href="index.html" aria-label="Andrea Viñarte, Estudio Socio Jurídico. Inicio"><svg class="flor" viewBox="61 65 670 670" aria-hidden="true"><defs><clipPath id="a-t"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/></clipPath><clipPath id="a-b"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></clipPath><clipPath id="a-l"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/></clipPath><clipPath id="a-r"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/></clipPath></defs><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171" fill="#F9F0E3"/><g clip-path="url(#a-l)"><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="#4F6A59"/><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="none" stroke="#BE9B53" stroke-width="16"/></g><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#17392B"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/><g clip-path="url(#a-l)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#a-r)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#a-t)"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/></g><g clip-path="url(#a-l)"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/></g><g fill="none" stroke="#BE9B53" stroke-width="16"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></g></svg><span class="lg"><img class="lg-osc" src="logo.webp" alt="" width="960" height="244" onerror="this.closest('.marca').classList.add('sin-logo')"></span><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span></a>
+<header class="top"><div class="in">
+  <a class="marca" href="index.html" aria-label="Andrea Matilde Viñarte Suárez, Abordaje Sociojurídico Integral. Inicio"><svg class="flor" viewBox="61 65 670 670" aria-hidden="true"><defs><clipPath id="a-t"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/></clipPath><clipPath id="a-b"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></clipPath><clipPath id="a-l"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/></clipPath><clipPath id="a-r"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/></clipPath></defs><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171" fill="#F9F0E3"/><g clip-path="url(#a-l)"><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="#4F6A59"/><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="none" stroke="#BE9B53" stroke-width="16"/></g><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#17392B"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/><g clip-path="url(#a-l)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#a-r)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#a-t)"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/></g><g clip-path="url(#a-l)"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/></g><g fill="none" stroke="#BE9B53" stroke-width="16"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></g></svg><span class="texto">Andrea Matilde<br>Viñarte Suárez<small>Abordaje Sociojurídico Integral</small></span></a>
   <a class="btn osc" href="index.html">Volver al inicio</a>
 </div></header>
 <main class="wrap legal">
 <h1>Información legal</h1>
 <section id="aviso"><h2>Aviso legal</h2>
-<p>Este sitio presenta la actividad profesional de Andrea Matilde Viñarte Suarez, abogada y licenciada en Trabajo Social, con atención en Moreno y Zona Oeste, Provincia de Buenos Aires, y de forma virtual.</p>
+<p>Este sitio presenta la actividad profesional de Andrea Matilde Viñarte Suárez, abogada y licenciada en Trabajo Social, con atención en Moreno, zona oeste, provincia de Buenos Aires, y online. Matrículas: Abogacía, Tomo IV, Folio 366, CAMGR; Trabajo Social N° 17.132, Colegio de Trabajadores Sociales de la Provincia de Buenos Aires.</p>
 <p>La información publicada es general y orientativa. No reemplaza una consulta profesional ni garantiza un resultado o un plazo. Leer este sitio o enviar un mensaje no genera por sí solo una relación profesional.</p></section>
 <section id="privacidad"><h2>Privacidad</h2>
 <p>Este sitio no tiene formularios ni registro de usuarios. Si escribís por WhatsApp o por email, los datos que envíes se usan para responder tu consulta. Esos servicios tienen sus propias políticas de privacidad.</p>
@@ -134,11 +130,11 @@ img,svg{display:block}
 </main>
 <footer class="pie"><div class="wrap">
   <div class="arriba">
-    <a class="marca" href="index.html" aria-label="Andrea Viñarte, Estudio Socio Jurídico. Inicio"><svg class="flor" viewBox="61 65 670 670" aria-hidden="true"><defs><clipPath id="p-t"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/></clipPath><clipPath id="p-b"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></clipPath><clipPath id="p-l"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/></clipPath><clipPath id="p-r"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/></clipPath></defs><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171" fill="#F9F0E3"/><g clip-path="url(#p-l)"><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="#4F6A59"/><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="none" stroke="#BE9B53" stroke-width="16"/></g><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#17392B"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/><g clip-path="url(#p-l)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#p-r)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#p-t)"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/></g><g clip-path="url(#p-l)"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/></g><g fill="none" stroke="#BE9B53" stroke-width="16"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></g></svg><span class="lg"><img class="lg-claro" src="logo-claro.webp" alt="" width="960" height="244" onerror="this.closest('.marca').classList.add('sin-logo')"></span><span class="texto">Andrea Viñarte<small>Estudio Socio Jurídico</small></span></a>
+    <a class="marca" href="index.html" aria-label="Andrea Matilde Viñarte Suárez, Abordaje Sociojurídico Integral. Inicio"><svg class="flor" viewBox="61 65 670 670" aria-hidden="true"><defs><clipPath id="p-t"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/></clipPath><clipPath id="p-b"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></clipPath><clipPath id="p-l"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/></clipPath><clipPath id="p-r"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/></clipPath></defs><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171" fill="#F9F0E3"/><g clip-path="url(#p-l)"><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="#4F6A59"/><ellipse data-k="h" cx="300" cy="570" rx="172" ry="176" fill="none" stroke="#BE9B53" stroke-width="16"/></g><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#17392B"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/><g clip-path="url(#p-l)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#p-r)"><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175" fill="#4F6A59"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#4F6A59"/></g><g clip-path="url(#p-t)"><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184" fill="#17392B"/></g><g clip-path="url(#p-l)"><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170" fill="#BE9B53"/></g><g fill="none" stroke="#BE9B53" stroke-width="16"><ellipse data-k="l" cx="245" cy="402" rx="164" ry="171"/><ellipse data-k="r" cx="552" cy="401" rx="161" ry="170"/><ellipse data-k="t" cx="399" cy="264" rx="170" ry="175"/><ellipse data-k="b" cx="399" cy="527" rx="170" ry="184"/></g></svg><span class="lg"><img src="logo.webp" alt="" width="960" height="244" onerror="this.closest('.marca').classList.add('sin-logo')"></span><span class="texto">Andrea Matilde<br>Viñarte Suárez<small>Abordaje Sociojurídico Integral</small></span></a>
     <nav aria-label="Pie de página"><a href="index.html#sobre-mi">Sobre mí</a><a href="index.html#servicios">Servicios</a><a href="index.html#preguntas">Preguntas frecuentes</a><a href="index.html#contacto">Contacto</a></nav>
   </div>
   <nav aria-label="Legales"><a href="legal.html#aviso">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#terminos">Términos</a></nav>
-  <div class="fin"><span>© <span id="anio">2026</span> Andrea Matilde Viñarte Suarez</span><span>Diseño &amp; creación web · <a href="https://iuremarketingabogados.com.ar/" target="_blank" rel="noopener">IURE</a></span></div>
+  <div class="fin"><span>© <span id="anio">2026</span> Andrea Matilde Viñarte Suárez</span><span>Diseño &amp; creación web · <a href="https://iuremarketingabogados.com.ar/" target="_blank" rel="noopener">IURE</a></span></div>
 </div></footer>
 <script>
 /* Logo: los círculos se separan y se vuelven a unir cada tanto */
