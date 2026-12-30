@@ -273,7 +273,11 @@ h3+.preg{border-top:1px solid var(--dorado)}
 
 /* Cierre */
 .cierre{position:relative;padding-block:clamp(84px,10vw,140px) 64px}
-.cara{width:clamp(132px,13vw,176px);aspect-ratio:1;outline:1px solid var(--dorado);outline-offset:7px;margin:0 0 36px 8px}
+.cara{width:min(100% - 16px,340px);aspect-ratio:1;outline:1px solid var(--dorado);outline-offset:7px;margin:0 0 44px 8px}
+@media(min-width:760px){
+  .final{display:grid;grid-template-columns:1fr clamp(280px,34vw,480px);gap:clamp(32px,5vw,80px);align-items:center}
+  .cara{order:1;width:auto;margin:0 8px 0 0}
+}
 .cierre .sub{font-size:18px;margin-top:20px;max-width:46ch}
 .cierre .fondo{position:absolute;inset:0;background:var(--arena);clip-path:inset(calc((1 - var(--p,1))*90px) calc((1 - var(--p,1))*var(--gutter)) 0)}
 .cierre .wrap{display:grid;gap:52px}
@@ -457,7 +461,7 @@ html:not(.js) .caso .resp{padding-bottom:24px}
     <div class="nota r" aria-live="polite">
       <p data-m="legal">Como Abogada, te explico en palabras claras qué pide la ley: los requisitos, la documentación, quiénes heredan y por qué, y cada etapa del proceso, paso a paso.</p>
       <p data-m="social">Como Trabajadora Social, primero hacemos una Entrevista Social en profundidad. Identificamos en conjunto tu aquí y ahora: qué querés, por qué y cómo. Despejamos dudas, mitos y miedos, todo antes de mover un papel.</p>
-      <p data-m="juntas" class="on">Con las dos miradas, evaluamos con vos las posibles alternativas legales y elegimos el mejor camino, junto a las personas que lo van a transitar.</p>
+      <p data-m="juntas" class="on">Con las dos miradas, evalúo con vos las posibles alternativas legales y elegimos el mejor camino, junto a las personas que lo van a transitar.</p>
     </div>
     <p class="aclara r">Relato inventado a modo de ejemplo. No corresponde a ninguna persona atendida.</p>
   </div>
@@ -502,14 +506,14 @@ html:not(.js) .caso .resp{padding-bottom:24px}
   <div class="wrap" data-cont>
     <h2 class="r" id="t-cas">¿Te está pasando esto?</h2>
     <div class="casos r" style="--i:1">
-      <article class="caso on"><h3><button aria-expanded="true" aria-controls="c0"><span>Falleció un familiar y no sabemos cómo seguir</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c0"><div><div class="resp"><p>No tenés que resolver todo hoy. Empezamos por ver qué papeles hay y quiénes son los herederos.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20falleci%C3%B3%20un%20familiar%20y%20no%20sabemos%20c%C3%B3mo%20seguir">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
-      <article class="caso"><h3><button aria-expanded="false" aria-controls="c1"><span>Vivo hace años en una propiedad sin papeles</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c1"><div><div class="resp"><p>Miramos cuánto tiempo pasó y qué comprobantes guardaste, para saber si la usucapión es una opción.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20vivo%20hace%20a%C3%B1os%20en%20una%20propiedad%20sin%20papeles">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
+      <article class="caso on"><h3><button aria-expanded="true" aria-controls="c0"><span>Falleció un familiar y no sabemos cómo seguir</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c0"><div><div class="resp"><p>No tenés que resolver todo hoy. Empiezo por ver qué papeles hay y quiénes son los herederos.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20falleci%C3%B3%20un%20familiar%20y%20no%20sabemos%20c%C3%B3mo%20seguir">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
+      <article class="caso"><h3><button aria-expanded="false" aria-controls="c1"><span>Vivo hace años en una propiedad sin papeles</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c1"><div><div class="resp"><p>Miro cuánto tiempo pasó y qué comprobantes guardaste, para saber si la usucapión es una opción.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20vivo%20hace%20a%C3%B1os%20en%20una%20propiedad%20sin%20papeles">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
       <article class="caso"><h3><button aria-expanded="false" aria-controls="c2"><span>Me despidieron o me quieren hacer firmar un acuerdo</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c2"><div><div class="resp"><p>Antes de firmar, revisamos juntos la propuesta y lo que dice cada papel.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20me%20despidieron%20o%20me%20quieren%20hacer%20firmar%20un%20acuerdo">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
       <article class="caso"><h3><button aria-expanded="false" aria-controls="c3"><span>Me dicen que renuncie, pero no sé si lo que me van a pagar es lo que corresponde</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c3"><div><div class="resp"><p>Antes de renunciar, conviene revisar tu antigüedad, tu sueldo y qué te están ofreciendo. Muchas veces lo que parece una renuncia es, en realidad, un despido encubierto, y la diferencia en lo que te corresponde cobrar es grande.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20me%20dicen%20que%20renuncie%20y%20quiero%20revisar%20lo%20que%20me%20ofrecen">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
       <article class="caso"><h3><button aria-expanded="false" aria-controls="c4"><span>Necesito tramitar el CUD y no sé por dónde empezar</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c4"><div><div class="resp"><p>Te acompaño a revisar los requisitos, reunir la documentación y preparar el trámite del Certificado Único de Discapacidad, paso a paso y sin vueltas.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20necesito%20tramitar%20el%20CUD">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
-      <article class="caso"><h3><button aria-expanded="false" aria-controls="c5"><span>La casa está a mi nombre, pero no puedo escriturar</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c5"><div><div class="resp"><p>Pasa seguido, también cuando solo hay boleto. Primero vemos qué documento tenés y a nombre de quién está.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20no%20puedo%20escriturar%20mi%20casa">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
-      <article class="caso"><h3><button aria-expanded="false" aria-controls="c6"><span>Mi obra social no me cubre lo que necesito</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c6"><div><div class="resp"><p>Si te niegan una prestación, un medicamento o un tratamiento, primero se reclama ante la obra social y, si no responde, se puede presentar un amparo. Revisamos tu situación y vemos el camino más rápido.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20mi%20obra%20social%20no%20me%20cubre%20lo%20que%20necesito">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
-      <article class="caso"><h3><button aria-expanded="false" aria-controls="c7"><span>Quiero comprar o vender y tengo miedo de equivocarme</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c7"><div><div class="resp"><p>Antes de firmar o entregar dinero, revisamos los papeles y a nombre de quién está la propiedad.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20quiero%20comprar%20o%20vender%20y%20no%20quiero%20equivocarme">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
+      <article class="caso"><h3><button aria-expanded="false" aria-controls="c5"><span>La casa está a mi nombre, pero no puedo escriturar</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c5"><div><div class="resp"><p>Pasa seguido, también cuando solo hay boleto. Primero veo qué documento tenés y a nombre de quién está.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20no%20puedo%20escriturar%20mi%20casa">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
+      <article class="caso"><h3><button aria-expanded="false" aria-controls="c6"><span>Mi obra social no me cubre lo que necesito</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c6"><div><div class="resp"><p>Si te niegan una prestación, un medicamento o un tratamiento, primero se reclama ante la obra social y, si no responde, se puede presentar un amparo. Reviso tu situación y busco el camino más rápido.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20mi%20obra%20social%20no%20me%20cubre%20lo%20que%20necesito">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
+      <article class="caso"><h3><button aria-expanded="false" aria-controls="c7"><span>Quiero comprar o vender y tengo miedo de equivocarme</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c7"><div><div class="resp"><p>Antes de firmar o entregar dinero, reviso los papeles y a nombre de quién está la propiedad.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20quiero%20comprar%20o%20vender%20y%20no%20quiero%20equivocarme">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
       <article class="caso"><h3><button aria-expanded="false" aria-controls="c8"><span>Quiero dejar mi casa ordenada para mis hijos y evitar conflictos</span><svg aria-hidden="true"><use href="#i-fl"/></svg></button></h3><div class="pliegue" id="c8"><div><div class="resp"><p>Se puede planificar en vida: testamento, donación con reserva de usufructo o partición entre hijos. La idea es que decidas vos, con tiempo, y que mañana no haya peleas ni papeles trabados.</p><a class="link" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20quiero%20dejar%20mi%20casa%20ordenada%20para%20mis%20hijos">Consultar por WhatsApp<svg aria-hidden="true"><use href="#i-fl"/></svg></a></div></div></div></article>
     </div>
   </div>
@@ -534,12 +538,12 @@ html:not(.js) .caso .resp{padding-bottom:24px}
 
 <section class="sec" id="consulta" data-lado="izq" data-sale="der" data-tono="crema">
   <div class="wrap" data-cont>
-    <h2 class="r">Cómo trabajamos</h2>
+    <h2 class="r">Cómo vamos a trabajar</h2>
     <p class="bajada r" style="--i:1">La primera consulta es una entrevista de orientación, presencial o virtual. Los tiempos de cada trámite dependen de la justicia, y eso también te lo explico.</p>
     <ol class="pasos">
       <li class="paso"><i class="pt"></i><div class="r"><h3>1. Me escribís</h3><p>Me contás por WhatsApp, en pocas palabras, qué está pasando.</p></div></li>
       <li class="paso"><i class="pt"></i><div class="r" style="--i:1"><h3>2. Conversamos</h3><p>Coordinamos la entrevista y te escucho con tiempo.</p></div></li>
-      <li class="paso"><i class="pt"></i><div class="r" style="--i:2"><h3>3. Vemos los papeles</h3><p>Revisamos qué documentación tenés y qué falta.</p></div></li>
+      <li class="paso"><i class="pt"></i><div class="r" style="--i:2"><h3>3. Reviso los papeles</h3><p>Miro qué documentación tenés y te digo qué falta.</p></div></li>
       <li class="paso"><i class="pt"></i><div class="r" style="--i:3"><h3>4. Te explico las opciones</h3><p>Te cuento los caminos posibles para que decidas con información.</p></div></li>
     </ol>
     <p class="arancel r">La consulta es arancelada, conforme a la Ley 14.967 y al nomenclador del Colegio de Trabajadores Sociales de la Provincia de Buenos Aires. Antes de avanzar, te informo el valor y qué incluye.</p>
@@ -590,11 +594,11 @@ html:not(.js) .caso .resp{padding-bottom:24px}
 <section class="cierre" id="contacto" data-lado="izq" data-tono="papel">
   <div class="fondo"></div>
   <div class="wrap">
-    <div>
-      <figure class="foto cara r" data-falta="contacto.webp"><img src="contacto.webp" alt="Andrea Viñarte" width="520" height="520" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
-      <h2 class="r">Hablemos de tu situación</h2>
+    <div class="final">
+      <figure class="foto cara r" data-falta="contacto.webp"><img src="contacto.webp" alt="Andrea Viñarte" width="873" height="873" loading="lazy" onerror="this.parentNode.classList.add('falta')"></figure>
+      <div><h2 class="r">Hablemos de tu situación</h2>
       <p class="sub r">Contame qué está pasando y vemos cómo seguir.</p>
-      <a class="btn" id="fin" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20quiero%20hacerte%20una%20consulta"><svg aria-hidden="true"><use href="#i-wa"/></svg>Consultar por WhatsApp</a>
+      <a class="btn" id="fin" target="_blank" rel="noopener" href="https://wa.me/5491156166561?text=Hola%20Andrea%2C%20quiero%20hacerte%20una%20consulta"><svg aria-hidden="true"><use href="#i-wa"/></svg>Consultar por WhatsApp</a></div>
     </div>
     <div class="datos r">
       <div><h3>Dónde atiendo</h3>Moreno, zona oeste, provincia de Buenos Aires, y online.</div>
